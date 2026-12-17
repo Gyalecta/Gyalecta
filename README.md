@@ -9,7 +9,6 @@ I’m interested in backend engineering and distributed systems, especially how 
 | Project | What I worked on |
 | --- | --- |
 | [Digital Generations](https://github.com/Gyalecta/digital-generations) | Studied internet adoption among adults aged 65–74 in Italy using Eurostat data. Compared linear regression with a simple baseline on a chronological test split. |
-| [Learning ML](https://github.com/Gyalecta/Learning-ML) | A collection of Python exercises and experiments documenting what I’m learning about machine learning. |
 
 ## Current focus
 
